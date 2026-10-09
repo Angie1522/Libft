@@ -1,41 +1,34 @@
-# 🌟 Angie Casado — Desarrolladora en formación  
-### Construyendo mi camino en el mundo tech desde 42 Málaga 🚀✨
+# Cursus 42 — Programming Projects
 
-¡Hola! Soy Angie, una persona creativa, curiosa y en plena transición profesional hacia el desarrollo de software. Después de años trabajando en atención al cliente, descubrí que mi verdadera pasión está en **resolver problemas**, **crear cosas desde cero** y **aprender sin parar**.  
-Ahora estudio en **42 Málaga**, donde aprendo programación a través de proyectos reales, retos y mucha colaboración.
+This repository documents my learning journey through programming exercises and projects completed as part of my software development training.
 
----
+## Projects
 
-## 🧠 Tecnologías que estoy aprendiendo
-- 🟦 **C**  
-- 🐚 **Shell / Bash**
-- 🐍 **Python** 
-- 🐧 **Linux**  
-- 🔧 **Git & GitHub**  
-- 🧩 Resolución de problemas  
-- 🌱 Aprendizaje autónomo
+The repository includes exercises and projects focused on programming fundamentals, problem-solving and software development.
 
----
+Examples of topics covered:
 
-## 🎨 Un poco sobre mí
-Soy una persona muy creativa y artística, y eso influye en cómo aprendo y cómo programo. Me gusta entender el *por qué* de las cosas, experimentar, equivocarme y volver a intentarlo.  
-Mi objetivo es crecer como desarrolladora y aportar valor en equipos donde se valore la curiosidad, la comunicación y las ganas de mejorar.
+* **C programming:** functions, pointers, memory management and code organization, where applicable to each project.
+* **Python:** programming exercises and problem-solving.
+* **Algorithms:** practicing logical thinking and implementing solutions to programming challenges.
 
----
+## What I'm learning
 
-## 📚 Proyectos de 42
-Aquí iré subiendo mis proyectos del cursus de 42:
+Through these projects, I'm developing my ability to:
 
-- 🚧 **Proyectos en desarrollo** — Estoy subiendo mis primeros trabajos mientras avanzo en el cursus.  
-- 🧩 **Ejercicios de aprendizaje** — Pequeños retos de programación que me ayudan a mejorar cada día.  
-- ✨ **Work in progress** — Mi GitHub crecerá junto a mi camino como desarrolladora.
+* Break problems down into smaller, manageable tasks.
+* Write and organize code.
+* Debug errors and understand program behavior.
+* Work independently and learn new technical concepts.
 
----
+## Current direction
 
-## 🌈 Objetivo
-Seguir aprendiendo, crear proyectos que me reten y encontrar una oportunidad profesional donde pueda crecer como desarrolladora junior.
+I'm continuing my development journey through Java, web development with HTML and CSS, and SQL/MySQL.
 
----
+I'm particularly interested in application development, automation and exploring robotics in the future.
 
-## 📬 Contacto
-- 💼 LinkedIn: *https://www.linkedin.com/in/angie-casado-775294256/*
+## About me
+
+I'm building my career in software development and looking for opportunities to apply my knowledge, collaborate with technical teams and continue learning through practical projects.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/angie-casado/)
